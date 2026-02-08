@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bài tập 2</title>
+
+    <!-- CSS cho xoá mềm -->
+    <style>
+        .deleted {
+            text-decoration: line-through;
+            color: gray;
+        }
+
+        table {
+            border-collapse: collapse;
+            width: 60%;
+        }
+
+        th, td {
+            border: 1px solid black;
+            padding: 6px;
+            text-align: center;
+        }
+    </style>
+
+    <!-- JS -->
+    <script src="main.js"></script>
+</head>
+<body>
+
+    <h2>QUẢN LÝ POSTS</h2>
+
+    <!-- BẢNG POSTS -->
+    <table>
+        <thead>
+            <tr>
+                <th>ID</th>
+                <th>TITLE</th>
+                <th>VIEWS</th>
+                <th>ACTION</th>
+            </tr>
+        </thead>
+        <tbody id="body_table"></tbody>
+    </table>
+
+    <hr>
+
+    <!-- FORM -->
+    <h3>THÊM / SỬA POST</h3>
+
+    <input type="text" id="id_txt" placeholder="Bỏ trống để tạo mới">
+    <input type="text" id="title_txt" placeholder="Title">
+    <input type="text" id="view_txt" placeholder="Views">
+
+    <br><br>
+
+    <input type="submit" value="Save" onclick="Save()">
+
+</body>
+</html>
